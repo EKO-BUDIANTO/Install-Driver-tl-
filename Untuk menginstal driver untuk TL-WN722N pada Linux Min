@@ -1,0 +1,8 @@
+Untuk menginstal driver untuk TL-WN722N pada Linux Mint, 
+Anda perlu mengidentifikasi versi perangkat Anda dan kemudian menggunakan instalasi baris perintah,
+mungkin dari repositori PPA atau dengan mengompilasi dari sumber GitHub.
+Untuk versi v4 (Realtek 8188eu) yang populer, metode yang disarankan adalah menggunakan
+perintah sudo add-apt-repository ppa:kelebek333/kablosuz, 
+sudo apt-get update, sudo apt install rtl8188eu-dkms, diikuti dengan reboot. J
+ika Anda memiliki versi lama, metode lain melibatkan pengklonan driver dari sumber seperti repositori GitHub rtl8188eu 
+, mengompilasinya, dan menginstalnya. Selalu boot ulang setelah instalasi dan pastikan Secure Boot dinonaktifkan di BIOS Anda.  
